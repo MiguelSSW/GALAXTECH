@@ -1,0 +1,52 @@
+[
+  {
+    "_id": "ALP",
+    "nombre": "Alpine F1 Team",
+    "pais": "Francia"
+  },
+  {
+    "_id": "AST",
+    "nombre": "Aston Martin",
+    "pais": "Reino Unido"
+  },
+  {
+    "_id": "FER",
+    "nombre": "Ferrari",
+    "pais": "Italia"
+  },
+  {
+    "_id": "HAA",
+    "nombre": "Haas F1 Team",
+    "pais": "Estados Unidos"
+  },
+  {
+    "_id": "MCL",
+    "nombre": "McLaren",
+    "pais": "Reino Unido"
+  },
+  {
+    "_id": "MER",
+    "nombre": "Mercedes",
+    "pais": "Alemania"
+  },
+  {
+    "_id": "RB",
+    "nombre": "RB F1 Team",
+    "pais": "Italia"
+  },
+  {
+    "_id": "RBR",
+    "nombre": "Red Bull",
+    "pais": "Austria"
+  },
+  {
+    "_id": "SAU",
+    "nombre": "Sauber",
+    "pais": "Suiza"
+  },
+  {
+    "_id": "WIL",
+    "nombre": "Williams",
+    "pais": "Reino Unido"
+  }
+]

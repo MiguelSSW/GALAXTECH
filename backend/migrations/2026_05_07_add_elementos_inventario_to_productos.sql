@@ -1,0 +1,3 @@
+ALTER TABLE productos
+    ADD COLUMN serie VARCHAR(100) NULL,
+    ADD COLUMN hostname VARCHAR(100) NULL;

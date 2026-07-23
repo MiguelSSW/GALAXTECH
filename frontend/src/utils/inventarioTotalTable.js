@@ -1,0 +1,55 @@
+export const inventarioTotalColumns = [
+    {
+        key: "id_inventario",
+        header: "ID Inventario",
+        render: (item) => `INV-${String(item.id_inventario).padStart(4, "0")}`,
+    },
+    { key: "id_producto", header: "ID Producto" },
+    { key: "serie", header: "Serie" },
+    { key: "tipo_activo", header: "Tipo Activo" },
+    { key: "marca", header: "Marca" },
+    { key: "modelo", header: "Modelo" },
+    {
+        key: "ram",
+        header: "RAM",
+        render: (item) => item.ram || item.capacidad_ram || "-",
+    },
+    {
+        key: "disco",
+        header: "Disco",
+        render: (item) => item.disco || item.capacidad_disco || "-",
+    },
+    { key: "fecha_recepcion", header: "Fecha Recepcion" },
+    { key: "orden_compra", header: "Orden Compra" },
+    {
+        key: "proveedor_nombre",
+        header: "Proveedor",
+        render: (item) => item.proveedor_nombre || item.id_proveedor || "-",
+    },
+    { key: "estado", header: "Estado" },
+    {
+        key: "hostname",
+        header: "Hostname",
+        render: (item) => item.hostname || item.hostname_producto || "-",
+    },
+    { key: "ticket_asignacion", header: "Ticket Asignacion" },
+    { key: "ticket_bodega", header: "Ticket Bodega" },
+    {
+        key: "entregado_a_usuario",
+        header: "Entregado A",
+        render: (item) => item.entregado_a_usuario || item.usuario_nombre || "-",
+    },
+    { key: "fecha_asignacion", header: "Fecha Asignacion" },
+    {
+        key: "usuario_nombre",
+        header: "Usuario",
+        render: (item) => item.usuario_nombre || item.id_user || "-",
+    },
+    {
+        key: "ingeniero_nombre",
+        header: "Ingeniero",
+        render: (item) => item.ingeniero_nombre || item.id_ingeniero || "-",
+    },
+    { key: "estado_solicitud", header: "Estado Solicitud" },
+    { key: "observacion", header: "Observacion" },
+]

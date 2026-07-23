@@ -1,0 +1,146 @@
+[
+  {
+    "_id": "ALB",
+    "nombre": "Alexander Albon",
+    "nacionalidad": "Thai",
+    "codigo_escuderia": "WIL"
+  },
+  {
+    "_id": "ALO",
+    "nombre": "Fernando Alonso",
+    "nacionalidad": "Spanish",
+    "codigo_escuderia": "AST"
+  },
+  {
+    "_id": "BEA",
+    "nombre": "Oliver Bearman",
+    "nacionalidad": "British",
+    "codigo_escuderia": "HAA"
+  },
+  {
+    "_id": "BOT",
+    "nombre": "Valtteri Bottas",
+    "nacionalidad": "Finnish",
+    "codigo_escuderia": "SAU"
+  },
+  {
+    "_id": "COL",
+    "nombre": "Franco Colapinto",
+    "nacionalidad": "Argentine",
+    "codigo_escuderia": "WIL"
+  },
+  {
+    "_id": "DOO",
+    "nombre": "Jack Doohan",
+    "nacionalidad": "Australian",
+    "codigo_escuderia": "ALP"
+  },
+  {
+    "_id": "GAS",
+    "nombre": "Pierre Gasly",
+    "nacionalidad": "French",
+    "codigo_escuderia": "ALP"
+  },
+  {
+    "_id": "HAM",
+    "nombre": "Lewis Hamilton",
+    "nacionalidad": "British",
+    "codigo_escuderia": "MER"
+  },
+  {
+    "_id": "HUL",
+    "nombre": "Nico Hülkenberg",
+    "nacionalidad": "German",
+    "codigo_escuderia": "HAA"
+  },
+  {
+    "_id": "LAW",
+    "nombre": "Liam Lawson",
+    "nacionalidad": "New Zealander",
+    "codigo_escuderia": "RB"
+  },
+  {
+    "_id": "LEC",
+    "nombre": "Charles Leclerc",
+    "nacionalidad": "Monegasque",
+    "codigo_escuderia": "FER"
+  },
+  {
+    "_id": "MAG",
+    "nombre": "Kevin Magnussen",
+    "nacionalidad": "Danish",
+    "codigo_escuderia": "HAA"
+  },
+  {
+    "_id": "NOR",
+    "nombre": "Lando Norris",
+    "nacionalidad": "British",
+    "codigo_escuderia": "MCL"
+  },
+  {
+    "_id": "OCO",
+    "nombre": "Esteban Ocon",
+    "nacionalidad": "French",
+    "codigo_escuderia": "ALP"
+  },
+  {
+    "_id": "PER",
+    "nombre": "Sergio Pérez",
+    "nacionalidad": "Mexican",
+    "codigo_escuderia": "RBR"
+  },
+  {
+    "_id": "PIA",
+    "nombre": "Oscar Piastri",
+    "nacionalidad": "Australian",
+    "codigo_escuderia": "MCL"
+  },
+  {
+    "_id": "RIC",
+    "nombre": "Daniel Ricciardo",
+    "nacionalidad": "Australian",
+    "codigo_escuderia": "RB"
+  },
+  {
+    "_id": "RUS",
+    "nombre": "George Russell",
+    "nacionalidad": "British",
+    "codigo_escuderia": "MER"
+  },
+  {
+    "_id": "SAI",
+    "nombre": "Carlos Sainz",
+    "nacionalidad": "Spanish",
+    "codigo_escuderia": "FER"
+  },
+  {
+    "_id": "SAR",
+    "nombre": "Logan Sargeant",
+    "nacionalidad": "American",
+    "codigo_escuderia": "WIL"
+  },
+  {
+    "_id": "STR",
+    "nombre": "Lance Stroll",
+    "nacionalidad": "Canadian",
+    "codigo_escuderia": "AST"
+  },
+  {
+    "_id": "TSU",
+    "nombre": "Yuki Tsunoda",
+    "nacionalidad": "Japanese",
+    "codigo_escuderia": "RB"
+  },
+  {
+    "_id": "VER",
+    "nombre": "Max Verstappen",
+    "nacionalidad": "Dutch",
+    "codigo_escuderia": "RBR"
+  },
+  {
+    "_id": "ZHO",
+    "nombre": "Guanyu Zhou",
+    "nacionalidad": "Chinese",
+    "codigo_escuderia": "SAU"
+  }
+]
